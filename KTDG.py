@@ -94,3 +94,4 @@ def delete_ticket(ticket_id: int, request: Request):
             "error": "ERR-CINE-02: Ticket ID does not exist."
         }
     )
+
